@@ -1,0 +1,16 @@
+[Unit]
+Description=Fut SG Sports
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/fut-sg-sports
+ExecStart=/usr/bin/node server.js
+Environment=PORT=3000
+Environment=SITE_PASSWORD=TROQUE-ESTA-SENHA
+Environment=DATA_KEY=TROQUE-POR-UMA-CHAVE-LONGA
+Environment=DATA_DIR=/var/lib/fut-sg-sports
+Restart=always
+User=futsg
+
+[Install]
+WantedBy=multi-user.target

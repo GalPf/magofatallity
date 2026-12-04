@@ -1,0 +1,8 @@
+{
+  "name": "fut-sg-sports",
+  "version": "1.0.0",
+  "description": "Cartas, times, presença e campeonato interno do Fut SG Sports",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
